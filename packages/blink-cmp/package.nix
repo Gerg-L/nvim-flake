@@ -9,13 +9,13 @@
 }:
 rustPlatform.buildRustPackage {
   pname = "blink.cmp";
-  version = "1.10.2-unstable-2026-11-04";
+  version = "1.10.2-unstable-2026-11-16";
 
   src = fetchFromGitHub {
     owner = "Saghen";
     repo = "blink.cmp";
-    rev = "7b31e1b6497be70f620bbad83a789929248697ac";
-    hash = "sha256-8m/YJF19Ws2WQAcYX8qc/nEKPMVhRyR/tU9WRwPHOtE=";
+    rev = "3d3631f641e6e9b60066f269f435d23c524ceeb0";
+    hash = "sha256-t0S5HAz6WMPmtRS5qWYcUKwQ41cPLyMSx1kSuFyFmt4=";
   };
   buildInputs = [
     aws-lc

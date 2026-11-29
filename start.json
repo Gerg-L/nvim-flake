@@ -22,9 +22,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "4c7599b48ea274d093def4108b3cb59bbaddd749",
-      "url": "https://github.com/lumen-oss/lz.n/archive/4c7599b48ea274d093def4108b3cb59bbaddd749.tar.gz",
-      "hash": "sha256-Lp1RHfmSLMg5Ay25+daLf6F+sKUgd4rcG6dtbcnyJC8="
+      "revision": "e17deca39dabe0d9c274547c10c25e3c8352d5d2",
+      "url": "https://github.com/lumen-oss/lz.n/archive/e17deca39dabe0d9c274547c10c25e3c8352d5d2.tar.gz",
+      "hash": "sha256-aHCzg01AS7fQKSagMzT0Gyo7VQU9cyBonC2H8nGeMPc="
     },
     "nvim-treesitter": {
       "type": "Git",
@@ -35,9 +35,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "19bdfc04f40ed2ccb3340591d125f759b0406875",
-      "url": "https://github.com/nvim-treesitter/nvim-treesitter/archive/19bdfc04f40ed2ccb3340591d125f759b0406875.tar.gz",
-      "hash": "sha256-EuLuGBCFN7enVAP8PCSefWv6rYx3673hb59PIA9oAn8="
+      "revision": "2d797b8323dc163566f3d7db9e3511af3d5cb637",
+      "url": "https://github.com/nvim-treesitter/nvim-treesitter/archive/2d797b8323dc163566f3d7db9e3511af3d5cb637.tar.gz",
+      "hash": "sha256-ETQM2m58gDcIpow2ooe4K8PGBhyVIftuUmGrMqJAvTE="
     },
     "plenary.nvim": {
       "type": "Git",
